@@ -16,4 +16,4 @@ R (dplyr, data.table, ggplot2, stringr), Excel, Git
 
 ## Contact
 
-[LinkedIn](www.linkedin.com/in/blessing-madzivanyika)
+[LinkedIn](https://www.linkedin.com/in/blessing-madzivanyika)
